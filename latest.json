@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "versionCode": 217,
-  "versionName": "2.1.7",
-  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.1.7/VirtualRegion-2.1.7.apk",
+  "versionCode": 218,
+  "versionName": "2.1.8",
+  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.1.8/VirtualRegion-2.1.8.apk",
   "releasePageUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/latest",
-  "sha256": "e08bd3ad5ff3142350a5fef42da4407b71d5ee04bf36e6f8db313330b6b2ab0d",
+  "sha256": "2c0d22afb7b4af8a201e628606956576458893d7fa8936aa0d9eaac750852372",
   "releaseNotes": {
-    "zh-CN": "修复虚拟相机导致某些应用闪退或失效问题",
-    "en": "Fixed crashes or loss of functionality in some apps when Virtual Camera is enabled."
+    "zh-CN": "OpenCell 基站查询半径上限和默认值调整为 4000 米。\n修复地图和 OpenCell API 凭据失效后反复报错的问题。",
+    "en": "Raised the OpenCell cell tower search radius limit and default to 4,000 meters.\nFixed repeated errors when map or OpenCell API credentials became invalid."
   },
   "apkSize": 77763262,
-  "publishedAt": "2026-11-24T13:54:33Z"
+  "publishedAt": "2026-11-28T19:46:54Z"
 }
