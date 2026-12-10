@@ -6,13 +6,6 @@
 
 [中文](#中文) · [English](#english) · [下载 / Download 2.1.9](https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/tag/v2.1.9)
 
-> [!WARNING]
-> **使用地区限制 / Regional Usage Restriction**
->
-> **中文：本模块不允许在中国使用，因此采用 Telegram 群组授权验证。**
->
-> **English: This module is not permitted for use in China. Authorization is therefore verified through the Telegram group.**
-
 ## 中文
 
 VirtualRegion 是面向 LSPosed 的 Android 环境模拟工具。测试多语言界面、复现网络条件、演示移动路线，或给相机应用一段可重复的输入，都可以使用保存好的配置。选好场景、应用给目标，再用同一套条件复测。
