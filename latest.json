@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "versionCode": 219,
-  "versionName": "2.1.9",
-  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.1.9/VirtualRegion-2.1.9.apk",
+  "versionCode": 220,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.0/VirtualRegion-2.2.0.apk",
   "releasePageUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/latest",
-  "sha256": "881f677c8fd568ee69ebdfe58b344dc7c24b87ec96948ea87b268d14bfcb466a",
+  "sha256": "a339c1cf75f1788e8dec634b3bb7aabbdebeb602ddb0577c4284c7cd2a73ae2d",
   "releaseNotes": {
-    "zh-CN": "修复客户端首页偶尔显示错误的已启用应用数量。\n全局模拟新增生效黑名单，名单内应用使用真实环境。",
-    "en": "Fixed an issue that could cause the home screen to show an incorrect count of enabled apps.\nAdded an exclusion list for global simulation so listed apps keep their real environment."
+    "zh-CN": "修复为应用分身或工作资料中的应用设置环境时，确认后可能无法保存的问题。",
+    "en": "Fixed a save error when applying an environment to apps in a clone or work profile."
   },
   "apkSize": 77796030,
-  "publishedAt": "2026-12-10T13:54:19Z"
+  "publishedAt": "2026-12-12T15:31:41Z"
 }
