@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "versionCode": 220,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.0/VirtualRegion-2.2.0.apk",
+  "versionCode": 221,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.1/VirtualRegion-2.2.1.apk",
   "releasePageUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/latest",
-  "sha256": "a339c1cf75f1788e8dec634b3bb7aabbdebeb602ddb0577c4284c7cd2a73ae2d",
+  "sha256": "8a6576e614f4cd42314472e7e1cdcde64ffe9f81de769ec759d3e30e9e6a7e61",
   "releaseNotes": {
-    "zh-CN": "修复为应用分身或工作资料中的应用设置环境时，确认后可能无法保存的问题。",
-    "en": "Fixed a save error when applying an environment to apps in a clone or work profile."
+    "zh-CN": "- 未手动选择时，虚拟基站按 5G、4G、3G、2G 的优先级注册。管理环境数据中的基站列表也按此顺序排列。\n- 补齐 Android 11、12 和 12L 的虚拟相机与麦克风适配，修复空素材配置导致的同步错误。\n- 改善 Wi-Fi 与定位模拟的兼容性，修复管理器日志重复记录的问题。",
+    "en": "- Automatic virtual cell registration prefers 5G, then 4G, 3G, and 2G. The environment data list follows the same order.\n- Extended virtual camera and microphone compatibility to Android 11, 12, and 12L. Fixed sync for empty media configurations.\n- Improved Wi-Fi and location simulation compatibility. Fixed duplicate Manager log entries."
   },
   "apkSize": 77796030,
-  "publishedAt": "2026-12-12T15:31:41Z"
+  "publishedAt": "2026-12-15T13:46:23Z"
 }
