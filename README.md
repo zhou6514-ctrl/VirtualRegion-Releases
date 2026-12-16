@@ -65,6 +65,31 @@
 
 Reproducing a Wi-Fi bug, checking a localized screen, or testing a camera flow with the same clip can take several rounds. Save the conditions once in VirtualRegion, apply them to the target app, and run the same scenario after each change.
 
+<table>
+<tr>
+<th>Workspace</th>
+<th>Saved environments</th>
+<th>Per-app profiles</th>
+</tr>
+<tr>
+<td><img src="assets/screenshots/workbench-en.png" alt="Workspace with the simulation switch and quick apply" width="225"></td>
+<td><img src="assets/screenshots/environments-en.png" alt="Searchable saved environments" width="225"></td>
+<td><img src="assets/screenshots/apps-en.png" alt="Choose a separate environment for each app instance" width="225"></td>
+</tr>
+<tr>
+<th>Route playback</th>
+<th>Quick apply</th>
+<th>Virtual media</th>
+</tr>
+<tr>
+<td><img src="assets/screenshots/routes-en.png" alt="Choose a target app and control route playback" width="225"></td>
+<td><img src="assets/screenshots/quick-apply-en.png" alt="Review the selected apps before applying an environment" width="225"></td>
+<td><img src="assets/screenshots/virtual-media-en.png" alt="Virtual media inputs and camera replacement settings" width="225"></td>
+</tr>
+</table>
+
+*English interface previews rendered with test data.*
+
 ### Location, wireless, and movement
 
 - **GPS and GNSS.** Search or pick a point in AMap or Google Maps, enter WGS‑84 coordinates, or return to the device location. Tune natural GPS drift. Captured altitude identifies live and cached readings. Android location can provide a fallback when a map request times out.
