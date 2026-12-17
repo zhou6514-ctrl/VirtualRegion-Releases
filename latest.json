@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "versionCode": 222,
-  "versionName": "2.2.2",
-  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.2/VirtualRegion-2.2.2.apk",
+  "versionCode": 223,
+  "versionName": "2.2.3",
+  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.3/VirtualRegion-2.2.3.apk",
   "releasePageUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/latest",
-  "sha256": "1679c50795d440b4ffe65f6d93776897d06eee9ff087bf0182fdebcdcc51e0ed",
+  "sha256": "87eacb00e681e12cc14c14f227bd19bc7035e856a98d865b6dd645400d40575d",
   "releaseNotes": {
-    "zh-CN": "- 修复部分设备打开高德地图时闪退的问题。\n- 改进定位和卫星状态回调、Wi-Fi 扫描数据及经典蓝牙发现的兼容性。",
-    "en": "- Fixed a crash when opening AMap on some devices.\n- Improved compatibility for location and satellite status callbacks, Wi-Fi scan data, and Bluetooth Classic discovery."
+    "zh-CN": "- 路线管理支持导入路线文件、导出单条路线和导出全部路线，保留路线点和关联环境。\n- 改善已配置应用的虚拟定位兼容性，网络定位请求由虚拟 GPS 提供。",
+    "en": "- Import route files and export one route or all routes, including their track points and linked environments.\n- Improve virtual location compatibility for configured apps by serving network location requests with virtual GPS."
   },
-  "apkSize": 70266861,
-  "publishedAt": "2026-12-16T12:34:52Z"
+  "apkSize": 70283245,
+  "publishedAt": "2026-12-17T22:20:17Z"
 }
