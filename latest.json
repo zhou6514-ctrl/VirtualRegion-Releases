@@ -4,7 +4,7 @@
   "versionName": "2.2.4",
   "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.4/VirtualRegion-2.2.4.apk",
   "releasePageUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/latest",
-  "sha256": "606cfb297ad17891a89ea6cf7ff437057c4b9e44aca27c56996e11e78ab69e23",
+  "sha256": "4f55228ae2d343dda65df6718d269740810d388721f5f2f6a2265e3d63d75792",
   "releaseNotes": {
     "zh-CN": "- 提升运动应用中的模拟 GPS 信号和路线跑步稳定性。\n- 修复从常用控制页面点击底部主页无响应的问题。",
     "en": "- Improved simulated GPS signal quality and route-running stability in sports apps.\n- Fixed Home navigation from the Quick controls page."
