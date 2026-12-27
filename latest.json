@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "versionCode": 223,
-  "versionName": "2.2.3",
-  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.3/VirtualRegion-2.2.3.apk",
+  "versionCode": 224,
+  "versionName": "2.2.4",
+  "apkUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/download/v2.2.4/VirtualRegion-2.2.4.apk",
   "releasePageUrl": "https://github.com/zhou6514-ctrl/VirtualRegion-Releases/releases/latest",
-  "sha256": "87eacb00e681e12cc14c14f227bd19bc7035e856a98d865b6dd645400d40575d",
+  "sha256": "606cfb297ad17891a89ea6cf7ff437057c4b9e44aca27c56996e11e78ab69e23",
   "releaseNotes": {
-    "zh-CN": "- 路线管理支持导入路线文件、导出单条路线和导出全部路线，保留路线点和关联环境。\n- 改善已配置应用的虚拟定位兼容性，网络定位请求由虚拟 GPS 提供。",
-    "en": "- Import route files and export one route or all routes, including their track points and linked environments.\n- Improve virtual location compatibility for configured apps by serving network location requests with virtual GPS."
+    "zh-CN": "- 提升运动应用中的模拟 GPS 信号和路线跑步稳定性。\n- 修复从常用控制页面点击底部主页无响应的问题。",
+    "en": "- Improved simulated GPS signal quality and route-running stability in sports apps.\n- Fixed Home navigation from the Quick controls page."
   },
   "apkSize": 70283245,
-  "publishedAt": "2026-12-17T22:20:17Z"
+  "publishedAt": "2026-12-27T19:33:07Z"
 }
